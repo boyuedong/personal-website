@@ -18,8 +18,14 @@ export function Header() {
   const pathname = usePathname()
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-xl">
-      <div className="container flex h-16 items-center justify-between">
+    <>
+      <div className="bg-yellow-500/10 border-b border-yellow-500/20 text-center py-2 px-4">
+        <p className="text-sm font-medium text-yellow-600 dark:text-yellow-400">
+          ⚠️ Website is getting some changes right now, links don't work! Come back later!
+        </p>
+      </div>
+      <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-xl">
+        <div className="container flex h-16 items-center justify-between">
         <Link
           href="/"
           className="font-mono text-lg font-semibold focus-ring rounded-md"
@@ -83,6 +89,7 @@ export function Header() {
         </nav>
       </div>
     </header>
+    </>
   )
 }
 
